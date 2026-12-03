@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>io.github.bantonsson</groupId>
+  <artifactId>remote-config-wasm-component</artifactId>
+  <version>0.1.0+fd1297f</version>
+  <name>Datadog remote-config WIT component, AOT-compiled for the JVM</name>
+  <description>The libdatadog remote-config WIT component (datadog:remote-config@0.1.0), AOT-compiled to JVM machine classes with Endive and shipped with its typed Java host engine and the wasm32-wasip2 binary itself. The jar's remote-config-aot-component.json record pairs the binary with the machine classes; ComponentHost verifies it at load time.</description>
+  <licenses>
+    <license>
+      <name>Apache-2.0</name>
+      <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
+    </license>
+  </licenses>
+  <properties>
+    <libdatadog.revision>fd1297fa04796079b93cf9ff823788e09f5be2e5</libdatadog.revision>
+    <typewire.version>0.0.1</typewire.version>
+    <endive.version>1.3.0</endive.version>
+    <wit.world>datadog:remote-config@0.1.0</wit.world>
+    <wasm.component.sha256>4dc8b7dc5a589cdda446ea2997c5e2f83069564b321c8b21ce1920ed02cc58ac</wasm.component.sha256>
+    <wasm.component.core.sha256>afa5684a2fc2fa4b29ceb2c70c31efcfb85c4d6b9aa768de3604dff041487ebb</wasm.component.core.sha256>
+  </properties>
+  <dependencies>
+    <dependency>
+      <groupId>io.roastedroot</groupId>
+      <artifactId>typewire-runtime</artifactId>
+      <version>0.0.1</version>
+      <scope>runtime</scope>
+    </dependency>
+    <dependency>
+      <groupId>io.roastedroot</groupId>
+      <artifactId>typewire-parser</artifactId>
+      <version>0.0.1</version>
+      <scope>runtime</scope>
+    </dependency>
+    <dependency>
+      <groupId>io.roastedroot</groupId>
+      <artifactId>typewire-wasi-p2</artifactId>
+      <version>0.0.1</version>
+      <scope>runtime</scope>
+    </dependency>
+    <dependency>
+      <groupId>run.endive</groupId>
+      <artifactId>runtime</artifactId>
+      <version>1.3.0</version>
+      <scope>runtime</scope>
+    </dependency>
+  </dependencies>
+</project>

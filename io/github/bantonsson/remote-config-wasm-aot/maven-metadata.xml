@@ -3,11 +3,11 @@
   <groupId>io.github.bantonsson</groupId>
   <artifactId>remote-config-wasm-aot</artifactId>
   <versioning>
-    <latest>0.1.0+b4106c4</latest>
-    <release>0.1.0+b4106c4</release>
+    <latest>0.1.0+fd1297f</latest>
+    <release>0.1.0+fd1297f</release>
     <versions>
-      <version>0.1.0+b4106c4</version>
+      <version>0.1.0+fd1297f</version>
     </versions>
-    <lastUpdated>20261126130629</lastUpdated>
+    <lastUpdated>20261203101731</lastUpdated>
   </versioning>
 </metadata>

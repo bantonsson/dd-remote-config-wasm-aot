@@ -1,0 +1,113 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.bantonsson",
+    "module": "remote-config-wasm-aot",
+    "version": "0.1.0+fd1297f",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.json",
+          "module": "json",
+          "version": {
+            "requires": "20250517"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "remote-config-wasm-aot-0.1.0+fd1297f.jar",
+          "url": "remote-config-wasm-aot-0.1.0+fd1297f.jar",
+          "size": 1540055,
+          "sha512": "99780b67b320baa804ac443d2511f682620880afa53b6a86fc0e5f14c3be41efa9c9166247676ef9a5414528f2dba3e67470d1ac4998d0dbc0c09fa90661db09",
+          "sha256": "5365b98801a06da8c2e2e62785009df14c5d570b44d4d4664973d397bb1f33b1",
+          "sha1": "8d3255c08ce11aa851229ae01ed88b4be4dd79bb",
+          "md5": "e7cf98a52057e766f8281647d004b50c"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "run.endive",
+          "module": "runtime",
+          "version": {
+            "requires": "1.3.0"
+          }
+        },
+        {
+          "group": "run.endive",
+          "module": "wasi",
+          "version": {
+            "requires": "1.3.0"
+          }
+        },
+        {
+          "group": "io.roastedroot",
+          "module": "typewire-runtime",
+          "version": {
+            "requires": "0.0.1"
+          }
+        },
+        {
+          "group": "io.roastedroot",
+          "module": "typewire-parser",
+          "version": {
+            "requires": "0.0.1"
+          }
+        },
+        {
+          "group": "io.roastedroot",
+          "module": "typewire-wasi-p2",
+          "version": {
+            "requires": "0.0.1"
+          }
+        },
+        {
+          "group": "org.json",
+          "module": "json",
+          "version": {
+            "requires": "20250517"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "remote-config-wasm-aot-0.1.0+fd1297f.jar",
+          "url": "remote-config-wasm-aot-0.1.0+fd1297f.jar",
+          "size": 1540055,
+          "sha512": "99780b67b320baa804ac443d2511f682620880afa53b6a86fc0e5f14c3be41efa9c9166247676ef9a5414528f2dba3e67470d1ac4998d0dbc0c09fa90661db09",
+          "sha256": "5365b98801a06da8c2e2e62785009df14c5d570b44d4d4664973d397bb1f33b1",
+          "sha1": "8d3255c08ce11aa851229ae01ed88b4be4dd79bb",
+          "md5": "e7cf98a52057e766f8281647d004b50c"
+        }
+      ]
+    }
+  ]
+}
